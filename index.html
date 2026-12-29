@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Italian Futurism · 1909–1916</title>
+<meta name="description" content="The speed, noise and shock of Italian Futurism, 1909 to 1916, with a present-day ode to mythic futurism.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#09142b;--paper:#fff1ce;--red:#ff4727;--sun:#ffce36;--blue:#1646ac;--fire:#ff8726}
+body{margin:0;background:var(--ink);color:var(--paper);font:1.125rem/1.6 Arial,Helvetica,sans-serif}
+main{max-width:1500px;margin:auto;padding:0 5%}
+header,footer{display:flex;justify-content:space-between;gap:1em;align-items:center;padding:1.5em 0;border-bottom:2px solid}
+header,footer,.label{font:bold .83rem/1.4 monospace;letter-spacing:.1em;text-transform:uppercase}
+header b,.label{color:var(--sun)}
+header b:before{content:"";display:inline-block;width:3em;height:.9em;margin-right:1em;transform:skew(-30deg);background:repeating-linear-gradient(90deg,var(--red) 0 5px,transparent 5px 9px)}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:8% 0 5%;border-bottom:2px solid}
+h1,h2,h3{margin:0;text-transform:uppercase;font-weight:1000;letter-spacing:-.055em;line-height:.96}
+h1{font:italic 1000 min(15vw,225px)/.83 Arial,Helvetica,sans-serif;letter-spacing:-.085em;margin-left:-.025em;text-shadow:.035em .035em var(--ink)}
+h1 span{display:block;color:var(--sun)}
+.hero p{max-width:38ch;margin:2em 0 0;font-size:clamp(1.12rem,1.65vw,1.5rem)}
+.art{position:absolute;z-index:-1;inset:0 0 0 43%;overflow:hidden;background:repeating-linear-gradient(151deg,transparent 0 12px,var(--blue) 12px 15px);clip-path:polygon(35% 0,100% 0,100% 100%,0 100%,30% 65%)}
+.art:before,.art:after,.art i{content:"";position:absolute;inset:0}
+.art:before{background:conic-gradient(from 12deg at 73% 53%,var(--fire) 0 13deg,var(--red) 13deg 38deg,transparent 38deg 54deg,var(--sun) 54deg 61deg,var(--blue) 61deg 100deg,var(--ink) 100deg 112deg,var(--red) 112deg 129deg,var(--fire) 129deg 154deg,var(--ink) 154deg 169deg,var(--blue) 169deg 205deg,var(--red) 205deg 231deg,transparent 231deg 271deg,var(--fire) 271deg 279deg,var(--blue) 279deg 319deg,var(--ink) 319deg)}
+.art i{inset:14% -8% 8% 34%;border-radius:50%;background:repeating-radial-gradient(circle closest-side,var(--sun) 0 24%,var(--red) 24% 44%,var(--ink) 44% 49%,transparent 49% 57%,var(--paper) 57% 59%,transparent 59% 65%,var(--paper) 65% 67%,transparent 67% 73%,var(--paper) 73% 75%,transparent 75% 100%);background-repeat:no-repeat}
+.art:after{background:linear-gradient(155deg,transparent 45%,var(--ink) 45% 48%,var(--paper) 48% 49%,var(--ink) 49% 51%,var(--red) 51% 58%,transparent 58%),repeating-linear-gradient(155deg,transparent 0 8px,var(--sun) 8px 10px);clip-path:polygon(0 55%,100% 11%,100% 42%,0 100%)}
+section{padding:4rem 0}
+h2{font-size:clamp(2.4rem,5.5vw,5rem);margin:.3em 0 .65em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+article{border-top:6px solid var(--red);padding-top:1em}
+article:nth-child(2){border-color:var(--fire)}
+article:last-child{border-color:var(--sun)}
+h3{font-size:clamp(1.6rem,2.65vw,2.5rem);margin-top:.5em}
+p{max-width:65ch;margin:1em 0 0}
+.war{background:var(--paper);color:var(--ink);padding:clamp(1.4rem,5vw,5rem);border-top:1rem solid var(--red);position:relative}
+.war:before{content:"";position:absolute;top:-1rem;right:0;width:40%;height:1rem;background:repeating-linear-gradient(-60deg,var(--ink) 0 9px,transparent 9px 16px)}
+.war h2{margin-top:0}
+.war p{font-size:1.1em}
+#timeline h3{margin:1.5em 0 .65em}
+#war .label{display:block;color:var(--blue);margin-bottom:.85rem}
+#war a{color:var(--blue)}
+#war a:hover{color:var(--ink)}
+#war a:focus-visible{outline-color:var(--blue)}
+#war .passage{display:grid;grid-template-columns:minmax(0,28fr) minmax(0,67fr);gap:5%;padding:1.5em 0;border-top:1px solid #09142b55;overflow-wrap:anywhere}
+#war .passage:last-child{padding-bottom:0}
+#war h3{margin:0;line-height:1.04;font-size:clamp(1.55rem,2.3vw,2.2rem)}
+#war p{max-width:none}
+#war p:first-child{margin-top:0}
+@media(max-width:900px){
+  #war .passage{display:block}
+  #war h3{margin-bottom:.7em}
+}
+footer{border:0;color:var(--sun)}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr;gap:2rem}
+.hero{padding:0 0 2rem}
+.art{position:relative;inset:auto;height:48vw;clip-path:polygon(0 0,100% 0,100% 100%,0 85%);margin-bottom:-12vw}
+h1{font-size:18vw}
+.hero p{margin-top:1.4em;max-width:55ch}
+section{padding:2.5rem 0}
+header,footer{font-size:.72rem}
+}
+html{scroll-padding-top:5rem}
+body{font-size:clamp(17px,1.35vw,21px)}
+a{color:var(--sun);text-underline-offset:.22em}
+a:hover{color:var(--paper)}
+:focus-visible{outline:3px solid var(--fire);outline-offset:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);border-bottom:2px solid;display:flex;justify-content:space-between;align-items:center;font:bold 14px/1.3 monospace;text-transform:uppercase}
+nav a{display:block;text-decoration:none;padding:1em 0;position:relative;color:var(--paper)}
+nav a:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:4px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .16s linear}
+nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}
+nav summary{cursor:pointer;color:var(--sun);padding:.9em 0}
+nav details{display:none}
+.hero p{width:43%}
+section:not(.war),#credits{padding:clamp(3rem,7vw,7rem) 0;border-top:1px solid #687085}
+section>.label:before,#credits>.label:before{content:"";display:inline-block;width:4.6em;height:1em;margin-right:1em;vertical-align:middle;background:repeating-linear-gradient(-58deg,var(--red) 0 6px,transparent 6px 11px)}
+h2,h3{overflow-wrap:anywhere;text-wrap:balance}
+h2{font-style:italic;font-size:clamp(2.55rem,6vw,6rem)}
+figure{margin:0;min-width:0}
+figure a,img{display:block;width:100%;height:auto}
+figure a{cursor:zoom-in}
+figcaption{font-size:17px;line-height:1.45;margin-top:.9rem}
+figcaption strong{display:block;font-size:1.15em;line-height:1.15;margin-bottom:.35em}
+figcaption span{display:block;font:bold 14px/1.45 monospace;color:var(--sun);margin-bottom:.5em}
+.spread,.pair,.notes,.plates{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.spread>*{min-width:0}
+.spread+.spread{margin-top:clamp(3.5rem,8vw,8rem)}
+.reverse{grid-template-columns:1fr 1.4fr}
+.reverse figure{order:2}
+.narrow{grid-template-columns: .85fr 1.25fr;padding-inline:6%}
+.spread h3{font-size:clamp(2rem,3.7vw,3.8rem)}
+#spark figure{border-left:8px solid var(--blue)}
+#city h2{font-size:min(10.5vw,10rem);margin-bottom:.28em}
+#city h3{margin-top:1.6em;color:var(--sun)}
+.notes{grid-template-columns:1fr 1fr;gap:0 6%;align-items:start}
+.notes p{border-top:1px solid #687085;padding-top:1em}
+.notes b{color:var(--fire)}
+.plates{grid-template-columns:repeat(12,minmax(0,1fr));gap:4rem 2%;align-items:start}
+.plates figure:first-child{grid-column:1/8}
+.plates figure:nth-child(2){grid-column:9/13;margin-top:26%}
+.plates figure:nth-child(3){grid-column:1/6}
+.plates figure:nth-child(4){grid-column:7/13;margin-top:10%}
+.plates figure:nth-child(5){grid-column:2/7}
+.plates figure:last-child{grid-column:7/13;margin-top:19%}
+.plates strong{font-size:clamp(1.45rem,2.2vw,2rem);letter-spacing:-.04em}
+.plates a{position:relative}
+.plates a:before{content:"";position:absolute;inset:0;outline:4px solid var(--sun);opacity:0}
+.plates a:hover:before{opacity:1}
+.plates span:after{content:" ↗";color:var(--fire)}
+.pair{grid-template-columns:1fr 1.15fr;align-items:end;margin-bottom:6vw}
+.pair p{margin-bottom:1.5em}
+#painters p,dt,dd,#credits p{border-top:1px solid #687085;padding:1em 0;margin:0}
+#painters p{max-width:none;display:grid;grid-template-columns:32% 1fr;gap:3%}
+#painters a{font-size:1.25em;font-weight:bold}
+dl{display:grid;grid-template-columns:25% 1fr;margin:0}
+dt{font:italic 900 clamp(1.7rem,4vw,4rem)/1 Arial;color:var(--sun);padding:.35em 0}
+dd{padding-right:5%}
+#credits{display:block;text-transform:none;letter-spacing:normal;font:17px/1.6 Arial;color:var(--paper)}
+#credits p{max-width:none}
+#credits p a{display:block;font-weight:bold}
+dialog{padding:1rem;width:100%;max-width:100%;height:100%;max-height:100%;border:0;color:var(--paper);background:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:1rem}
+body:has(dialog[open]){overflow:hidden}
+dialog img{height:100%;object-fit:contain;min-height:0}
+dialog div{display:flex;gap:.5rem;justify-content:center}
+dialog button{background:transparent;color:var(--sun);border:1px solid;padding:.65em;font:bold 17px monospace;cursor:pointer}
+dialog button:hover{background:var(--sun);color:var(--ink)}
+dialog output{text-align:center;font-size:17px}
+@media(max-width:1200px){
+nav>a{display:none}
+nav details{display:block;width:100%}
+nav details div{position:absolute;inset:100% 0 auto;background:var(--ink);max-height:70vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;padding:0 1em;border-bottom:4px solid var(--red)}
+nav a{padding:.8em 0}
+nav details div{column-gap:.8em}
+}
+@media(max-width:1000px){
+.narrow{padding:0}
+}
+@media(max-width:850px){.hero p{width:auto}}
+@media(max-width:720px){
+.spread,.notes,.pair,.plates,#painters p{display:block}
+.spread figure,.pair figure{margin-bottom:2rem}
+.plates figure:nth-child(n){margin:0 0 3rem}
+.plates figure:nth-child(2){width:83%;margin-left:auto}
+.plates figure:nth-child(3){width:92%}
+#painters a{display:block;margin-bottom:.5em}
+.pair{margin-bottom:3rem}
+dialog{padding:.65rem}
+dialog button{font-size:16px}
+}
+/* 09 · Ode to mythic futurism */
+#mythic{
+  --edge:-5.5555%;
+  --lift:min(11vw,10rem);
+  --pause:clamp(5rem,9vw,9rem);
+  --beat:clamp(2.25rem,4vw,4rem);
+  padding:0 0 var(--pause);
+  border:0;
+  overflow-wrap:anywhere;
+}
+/* The page width excludes the scrollbar, even where the images reach both edges. */
+@supports (width:1cqi){
+  body{container-type:inline-size}
+  #mythic{--edge:calc(50% - 50cqi)}
+}
+#mythic::before{
+  content:"";display:block;height:clamp(2.25rem,4vw,4.25rem);
+  background:linear-gradient(115deg,transparent 32%,var(--blue) 32% 67%,transparent 67% 68%,var(--red) 68% 75%,transparent 75% 76%,var(--sun) 76% 77%,transparent 77%);
+}
+#mythic .ode-cosmos,#mythic .ode-city{margin-inline:var(--edge)}
+#mythic figure a:focus-visible{outline-offset:-5px;outline:5px solid var(--sun)}
+#mythic .ode-opening{
+  position:relative;isolation:isolate;pointer-events:none;
+  display:grid;grid-template-columns:56% 41%;column-gap:3%;
+  margin-top:calc(-1 * var(--lift));
+}
+#mythic .ode-opening::before,#mythic .ode-opening::after{
+  content:"";position:absolute;inset:0 38% auto var(--edge);height:calc(var(--lift) + 1px);
+  background:var(--ink);z-index:-1;
+  clip-path:polygon(0 0,100% 0,calc(100% - min(6vw,5rem)) 100%,0 100%);
+}
+#mythic .ode-opening::after{right:calc(38% - .65rem);background:var(--red);z-index:-2}
+#mythic .ode-opening .label{margin:clamp(1.2rem,2.1vw,2rem) 0 1rem}
+#ode-title{margin:0;font-size:min(6.45vw,5.75rem);line-height:.91;letter-spacing:-.065em}
+#ode-title span{display:block;color:var(--sun);font-size:1.53em}
+#mythic .ode-opening p{margin:calc(var(--lift) + 1.6rem) 0 0;pointer-events:auto}
+#mythic .enchanted,#mythic .machine,#mythic .quest{
+  display:grid;grid-template-columns:minmax(0,46fr) minmax(0,50fr);
+  gap:var(--beat) 4%;align-items:center;
+}
+#mythic .enchanted,#mythic .quest{margin-top:var(--pause)}
+#mythic h3{margin:0;font-size:min(2.8vw,2.55rem);line-height:1.05;font-style:italic}
+#mythic h3 span{color:var(--red)}
+#mythic .verse{
+  margin:1.05em 0 0;max-width:none;
+  font-size:clamp(1.0625rem,1.96vw,1.8125rem);letter-spacing:-.02em;line-height:1.7;
+}
+#mythic .verse span{display:block;text-wrap:balance}
+#mythic blockquote{
+  grid-column:1/-1;margin:0;position:relative;
+  color:var(--sun);font:italic 1000 min(5.55vw,5.1rem)/.98 Arial,Helvetica,sans-serif;
+  text-transform:uppercase;letter-spacing:-.055em;
+}
+#mythic blockquote p{max-width:none;margin:0;text-wrap:balance}
+#mythic cite{display:block;color:var(--paper);margin-top:1rem}
+#mythic .enchanted blockquote{text-align:right}
+#mythic .enchanted blockquote::before,#mythic .quest blockquote::after{
+  content:"";position:absolute;top:.1em;width:11%;height:.75em;
+  background:repeating-linear-gradient(-58deg,var(--blue) 0 .08em,transparent .08em .16em);
+}
+#mythic .enchanted blockquote::before{left:0}
+#mythic .quest blockquote::after{right:0}
+#mythic .forgetting{margin:calc(1.5 * var(--pause)) 0;text-align:center}
+#mythic .ode-statue{width:59%;margin:0 auto var(--beat)}
+#mythic .machine{grid-template-columns:minmax(0,50fr) minmax(0,46fr)}
+#mythic .ode-observatory{grid-column:1/-1;margin-left:20%}
+#mythic .ode-crystal{grid-column:1/-1;margin-left:var(--edge);margin-right:8%}
+#mythic .flame{margin-top:var(--pause);text-align:center}
+#mythic .flame::before{
+  content:"";display:block;width:clamp(4rem,9vw,9rem);height:.75rem;margin:0 auto var(--beat);
+  background:repeating-linear-gradient(-58deg,var(--red) 0 6px,transparent 6px 11px);
+}
+#mythic .flame .verse{font-size:min(2.5vw,2.4rem)}
+#mythic .ode-city{margin-block:var(--beat)}
+#mythic .flame blockquote{font-size:min(6.25vw,5.6rem)}
+#mythic .ode-source{
+  max-width:62ch;margin:var(--beat) auto 0;padding-top:1.5rem;
+  border-top:2px solid var(--blue);font-size:1.0625rem;
+}
+@media(max-width:920px){
+  #mythic{--lift:min(9vw,3.2rem)}
+  #mythic .ode-opening,#mythic .enchanted,#mythic .machine,#mythic .quest{
+    display:flex;flex-direction:column;align-items:stretch;gap:var(--beat);
+  }
+  #mythic .ode-opening{gap:1.5rem}
+  #mythic .ode-opening::before{right:9%}
+  #mythic .ode-opening::after{right:calc(9% - .45rem)}
+  #mythic .ode-opening p{margin:0;max-width:56ch}
+  #ode-title{font-size:11.45vw}
+  #mythic h3{font-size:clamp(1.625rem,5.6vw,2.6rem)}
+  #mythic .verse,#mythic .flame .verse{font-size:clamp(1.0625rem,4.44vw,1.75rem)}
+  #mythic .ode-statue{width:78%}
+  #mythic .machine .stanza{align-self:center}
+  #mythic .ode-garden{margin-right:12%}
+  #mythic .ode-observatory{margin-left:10%}
+  #mythic .ode-tower{margin-left:16%}
+  #mythic .enchanted blockquote::before,#mythic .quest blockquote::after{display:none}
+  #mythic blockquote,#mythic .flame blockquote{font-size:clamp(2rem,8.5vw,4rem)}
+}
+@media(max-width:620px){
+  #mythic .ode-statue,#mythic .ode-garden,#mythic .ode-observatory,
+  #mythic .ode-crystal,#mythic .ode-tower,#mythic .ode-guardian{width:auto;margin-inline:var(--edge)}
+  #mythic .machine .stanza{align-self:stretch}
+}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes ode-wipe{
+    from{clip-path:polygon(0 0,0 0,-24% 100%,0 100%)}
+    to{clip-path:polygon(0 0,124% 0,100% 100%,0 100%)}
+  }
+  #mythic img.reveal{animation:ode-wipe .7s linear}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<body><main id="top">
+<header><b>Art in Italy</b><span>1909 — 1916</span></header>
+<div class="hero">
+<div class="art" aria-hidden="true"><i></i></div>
+<h1>Italian <span>Futurism</span></h1>
+<p>How do you paint the roar of a city? In 1909, the poet F. T. Marinetti launched Futurism with a manifesto celebrating speed, machinery and revolt against Italy’s reverence for the past.</p>
+</div>
+<nav aria-label="Sections">
+<a href="#top">Top</a>
+<a href="#spark">The spark</a>
+<a href="#city">The City Rises</a>
+<a href="#movement">Movement</a>
+<a href="#gallery">Gallery</a>
+<a href="#beyond">Beyond painting</a>
+<a href="#painters">Painters</a>
+<a href="#timeline">Timeline</a>
+<a href="#war">Futurism &amp; politics</a>
+<a href="#mythic">Mythic futurism</a>
+<a href="#credits">Credits</a>
+<details><summary>Section index / 1909–1916</summary><div><a href="#top">Top</a>
+<a href="#spark">The spark</a>
+<a href="#city">The City Rises</a>
+<a href="#movement">Movement</a>
+<a href="#gallery">Gallery</a>
+<a href="#beyond">Beyond painting</a>
+<a href="#painters">Painters</a>
+<a href="#timeline">Timeline</a>
+<a href="#war">Futurism &amp; politics</a>
+<a href="#mythic">Mythic futurism</a>
+<a href="#credits">Credits</a></div></details>
+</nav>
+<section id="spark" class="spread narrow">
+<figure>
+<a href="futurism-images/manifesto.jpg" aria-label="Enlarge Le Futurisme"><img loading="lazy" width="1056" height="1500" src="futurism-images/manifesto.jpg" alt="Front page of Le Figaro with the manifesto highlighted in yellow across two narrow columns."></a>
+<figcaption><strong>Le Futurisme</strong><span>F. T. Marinetti · 1909 · Le Figaro, 20 February</span></figcaption>
+</figure>
+<div><div class="label">01 / Paris · 20 February 1909</div>
+<h2>The spark</h2>
+<p>Halfway down the first column of <i>Le Figaro</i>, just below the contents, sits a small heading. <i lang="fr">Le Futurisme</i>. By the second column, Filippo Tommaso Marinetti is calling for the destruction of museums and libraries.</p>
+<p>His eleven demands put a racing car ahead of a celebrated Greek sculpture, the Winged Victory of Samothrace. He wanted poets to write about railway stations, factories and crowds on the move. He also praised militarism and war.</p>
+<p>For the painters who took up the name a year later, the problem was practical. A picture of a fast car could still look perfectly still. How could they get speed into the paint?</p></div>
+</section>
+<section id="city">
+<div class="label">02 / Close study · Milan, 1910</div>
+<h2>The City Rises</h2>
+<figure>
+<a href="futurism-images/the-city-rises.jpg" aria-label="Enlarge The City Rises"><img loading="lazy" width="2600" height="1722" src="futurism-images/the-city-rises.jpg" alt="A huge red horse bows its head between workers pulling in opposite directions. Scaffolding rises behind them."></a>
+<figcaption><strong>The City Rises</strong><span>Umberto Boccioni · 1910</span></figcaption>
+</figure>
+<h3>How to look at it</h3>
+<div class="notes">
+<p><b>01 / The red horse.</b> Find the dark eye just left of centre. Follow the curve of the lowered head up to the great blue sweep of the collar. The horse fills so much of the picture that the new city has to squeeze in along the top.</p>
+<p><b>02 / The workers.</b> On the right, a man in green stretches both arms along a taut line. Below the horse’s muzzle, another man pitches forwards, his legs trailing behind him. Try holding both poses in mind at once.</p>
+<p><b>03 / The scaffolding.</b> Look up to the right. Thin upright poles stand in front of red brickwork. For a moment there’s something steady to measure the heaving bodies against.</p>
+<p><b>04 / Broken colour.</b> Look closely at the blue collar. Fine streaks of red show through it. The strokes change direction as they cross the horse, then spill into the pale air. Where exactly does the animal end?</p>
+</div>
+</section>
+<section id="movement">
+<div class="label">03 / Four techniques</div>
+<h2>How they painted movement</h2>
+<div class="spread ">
+<figure>
+<a href="futurism-images/the-revolt.jpg" aria-label="Enlarge The Revolt"><img loading="lazy" width="1500" height="961" src="futurism-images/the-revolt.jpg" alt="Red angles point left across blue buildings ahead of a crowd with raised arms."></a>
+<figcaption><strong>The Revolt</strong><span>Luigi Russolo · 1911</span></figcaption>
+</figure>
+<div><div class="label">I / Direction</div><h3>Lines of force</h3><p>Start with the raised arms on the right. The red angles carry the crowd’s push all the way to the left edge, cutting straight through the houses. These are lines of force. They trace the direction of a movement even where there’s nobody moving.</p></div>
+</div>
+<div class="spread reverse">
+<figure>
+<a href="futurism-images/the-street-enters-the-house.jpg" aria-label="Enlarge The Street Enters the House"><img loading="lazy" width="1500" height="1488" src="futurism-images/the-street-enters-the-house.jpg" alt="A woman in a pale blouse leans over a balcony above builders and tilting houses."></a>
+<figcaption><strong>The Street Enters the House</strong><span>Umberto Boccioni · 1911</span></figcaption>
+</figure>
+<div><div class="label">II / Viewpoint</div><h3>Simultaneity</h3><p>We stand behind a woman at a balcony. We also seem to be looking straight down into the building site. The street cuts across her blouse and the houses tip towards her. Boccioni puts several impressions of the same moment into one view.</p></div>
+</div>
+<div class="spread narrow">
+<figure>
+<a href="futurism-images/solidity-of-fog.jpg" aria-label="Enlarge Solidity of Fog"><img loading="lazy" width="966" height="1500" src="futurism-images/solidity-of-fog.jpg" alt="Pale rings spread from a light above dark figures walking through blue fog."></a>
+<figcaption><strong>Solidity of Fog</strong><span>Luigi Russolo · 1912</span></figcaption>
+</figure>
+<div><div class="label">III / Rhythm</div><h3>Repeated forms</h3><p>A single light makes a succession of widening circles. Follow them down to the figures. Curves of blue pass across their coats and break them into bands. By repeating one shape at different scales, Russolo gives the fog a thickness you can almost measure.</p></div>
+</div>
+<div class="spread reverse">
+<figure>
+<a href="futurism-images/perfume.jpg" aria-label="Enlarge Perfume"><img loading="lazy" width="1500" height="1470" src="futurism-images/perfume.jpg" alt="A purple face tilts upwards into rippling bands of yellow, green and blue."></a>
+<figcaption><strong>Perfume</strong><span>Luigi Russolo · 1910</span></figcaption>
+</figure>
+<div><div class="label">IV / Colour</div><h3>Divided brushwork</h3><p>Look at the cheek. Separate marks of yellow and violet sit side by side. From further away they blend into a warm glow. This way of laying down colour came from Divisionism. Russolo bends the strokes around the face to suggest the drift of a scent.</p></div>
+</div>
+</section>
+<section id="gallery">
+<div class="label">04 / Umberto Boccioni · 1911–15</div>
+<h2>Gallery</h2>
+<div class="plates">
+<figure>
+<a href="futurism-images/the-farewells.jpg" aria-label="Enlarge States of Mind: The Farewells"><img loading="lazy" width="1500" height="1096" src="futurism-images/the-farewells.jpg" alt="A steam engine marked 6943 cuts through green figures embracing on both sides."></a>
+<figcaption><strong>States of Mind: The Farewells</strong><span>Umberto Boccioni · 1911</span>The engine number 6943 stays sharply legible while the embracing couples on either side dissolve into one another.</figcaption>
+</figure>
+<figure>
+<a href="futurism-images/laughter.jpg" aria-label="Enlarge Laughter"><img loading="lazy" width="1500" height="1257" src="futurism-images/laughter.jpg" alt="A laughing woman in a broad red hat among overlapping tables, bottles and glasses."></a>
+<figcaption><strong>Laughter</strong><span>Umberto Boccioni · 1911</span>Follow the curve of the red hat down to the woman’s mouth, then look for the same red in the glasses below.</figcaption>
+</figure>
+<figure>
+<a href="futurism-images/elasticity.jpg" aria-label="Enlarge Elasticity"><img loading="lazy" width="1500" height="1485" src="futurism-images/elasticity.jpg" alt="A rider on a red horse crosses a landscape of pylons and smoking chimneys."></a>
+<figcaption><strong>Elasticity</strong><span>Umberto Boccioni · 1912</span>The black uprights of the pylons make the red horse’s curved, stretching legs look even more springy.</figcaption>
+</figure>
+<figure>
+<a href="futurism-images/dynamism-of-a-cyclist.jpg" aria-label="Enlarge Dynamism of a Cyclist"><img loading="lazy" width="1500" height="1087" src="futurism-images/dynamism-of-a-cyclist.jpg" alt="A crouched figure in blue and gold surrounded by sweeping arcs of red and green."></a>
+<figcaption><strong>Dynamism of a Cyclist</strong><span>Umberto Boccioni · 1913</span>The long red arc on the left echoes the curve of the rider’s blue back.</figcaption>
+</figure>
+<figure>
+<a href="futurism-images/dynamism-of-a-soccer-player.jpg" aria-label="Enlarge Dynamism of a Soccer Player"><img loading="lazy" width="1500" height="1437" src="futurism-images/dynamism-of-a-soccer-player.jpg" alt="A compact mass of twisting red and violet shapes surrounded by pale blue wedges."></a>
+<figcaption><strong>Dynamism of a Soccer Player</strong><span>Umberto Boccioni · 1913</span>Pale wedges of blue cut into the dark red mass from both sides, compressing the player into a tight knot.</figcaption>
+</figure>
+<figure>
+<a href="futurism-images/charge-of-the-lancers.jpg" aria-label="Enlarge Charge of the Lancers"><img loading="lazy" width="1500" height="1071" src="futurism-images/charge-of-the-lancers.jpg" alt="Black lances cut across overlapping horses in grey, ochre and scraps of print."></a>
+<figcaption><strong>Charge of the Lancers</strong><span>Umberto Boccioni · 1915 · Paint and newspaper collage</span>Along the upper right edge, printed news survives beside the black spearheads that turn the cavalry into a single advancing mass.</figcaption>
+</figure>
+</div>
+</section>
+<section id="beyond">
+<div class="label">05 / Sculpture · Sound · Architecture · Print</div>
+<h2>Beyond painting</h2>
+<div class="pair">
+<figure>
+<a href="futurism-images/unique-forms.jpg" aria-label="Enlarge Unique Forms of Continuity in Space"><img loading="lazy" width="1204" height="1500" src="futurism-images/unique-forms.jpg" alt="A bronze figure strides forwards, with sharp fins sweeping back from its legs."></a>
+<figcaption><strong>Unique Forms of Continuity in Space</strong><span>Umberto Boccioni · 1913 · Posthumous bronze cast</span></figcaption>
+</figure>
+<div><h3>The air around a body</h3>
+<p>Boccioni made his striding figure in plaster in 1913. The bronze shown here was cast after his death. Look at the trailing calf. A blade of metal flares behind it, giving the displaced air as much substance as the leg.</p>
+<p>Even a bottle could set the eye moving. Start at its lip and follow the spiral down. The side opens out until it becomes part of the surface beneath it.</p>
+<figure>
+<a href="futurism-images/bottle-in-space.jpg" aria-label="Enlarge Development of a Bottle in Space"><img loading="lazy" width="1500" height="1200" src="futurism-images/bottle-in-space.jpg" alt="Curved bronze shelves spiral out from a bottle with a tall, narrow neck."></a>
+<figcaption><strong>Development of a Bottle in Space</strong><span>Umberto Boccioni · 1913 · Later bronze cast</span></figcaption>
+</figure></div>
+</div>
+<div class="spread ">
+<figure>
+<a href="futurism-images/intonarumori.jpg" aria-label="Enlarge Intonarumori"><img loading="lazy" width="1500" height="1186" src="futurism-images/intonarumori.jpg" alt="Two men stand among stacked wooden boxes with large horns facing in different directions."></a>
+<figcaption><strong>Intonarumori</strong><span>Luigi Russolo · 1913 · Photograph of the instruments</span></figcaption>
+</figure>
+<div><div class="label">Luigi Russolo / Sound</div><h3>An orchestra of noises</h3><p>In his 1913 manifesto <i>The Art of Noises</i>, Russolo asked listeners to pick out the sounds of a city. A motor hummed. A tram screeched. Could a composer arrange those sounds as carefully as notes for strings?</p><p>His <i lang="it">intonarumori</i> gave performers control over a range of rattles, roars and buzzes. A crank set the mechanism going. A lever changed the pitch. The flared horns projected the sound.</p></div>
+</div>
+<div class="spread reverse">
+<figure>
+<a href="futurism-images/the-power-station.jpg" aria-label="Enlarge The Power Station"><img loading="lazy" width="1026" height="1500" src="futurism-images/the-power-station.jpg" alt="Three tall ochre stacks rise between banks of sloping walls and fine overhead lines."></a>
+<figcaption><strong>The Power Station</strong><span>Antonio Sant’Elia · 1914</span></figcaption>
+</figure>
+<div><div class="label">Antonio Sant’Elia / Architecture</div><h3>A city built around power</h3><p>In this drawing, the view starts low down, at the foot of a steep bank of walls. The stacks climb high above us. Fine lines continue upwards into the sky.</p><p>Sant’Elia gave the machinery of a modern city the scale of a monument. In his designs for <i lang="it">La Città Nuova</i>, lifts ran up the outside of buildings and traffic crossed at different levels. His city remained on paper.</p></div>
+</div>
+<div class="spread ">
+<figure>
+<a href="futurism-images/zang-tumb-tumb.jpg" aria-label="Enlarge Zang Tumb Tumb"><img loading="lazy" width="1500" height="1158" src="futurism-images/zang-tumb-tumb.jpg" alt="An open book with black letters of different sizes running diagonally across an orange page."></a>
+<figcaption><strong>Zang Tumb Tumb</strong><span>F. T. Marinetti · 1914</span></figcaption>
+</figure>
+<div><div class="label">F. T. Marinetti / Typography</div><h3>Reading a bombardment</h3><p>Say the two heavy words across the orange page aloud. Now follow the smaller letters down to the right, stretching out the vowels. The size and angle of the type tell you how loud to be and how long to hold a sound.</p><p>Marinetti called this approach <i lang="it">parole in libertà</i>, or words in freedom. The sounds here imitate artillery at the siege of Adrianople. The excitement of reading them aloud was part of his glorification of war.</p></div>
+</div>
+</section>
+<section id="painters">
+<div class="label">06 / Three more signatories of the 1910 painters’ manifesto</div>
+<h2>The other painters</h2>
+<p><a href="https://en.wikipedia.org/wiki/Giacomo_Balla">Giacomo Balla ↗</a><span>In <i>Dynamism of a Dog on a Leash</i>, Balla repeats the dog’s paws, its wagging tail and the swinging lead. Each moves at a different speed. A short walk becomes a study of overlapping rhythms.</span></p>
+<p><a href="https://en.wikipedia.org/wiki/Gino_Severini">Gino Severini ↗</a><span>Severini lived in Paris and brought the dance hall into Futurism. In <i>Dynamic Hieroglyphic of the Bal Tabarin</i>, fragments of lettering and flags jostle with the dancers. Even the signs seem to turn.</span></p>
+<p><a href="https://en.wikipedia.org/wiki/Carlo_Carr%C3%A0">Carlo Carrà ↗</a><span>In <i>The Funeral of the Anarchist Galli</i>, Carrà recalled a clash between mourners and police. Poles and sticks cross above the crowd. Their competing diagonals make it hard to find a way through.</span></p>
+</section>
+<section id="timeline">
+<div class="label">07 / 1909 — 1944</div>
+<h2>Timeline</h2>
+<dl>
+<dt>1909</dt><dd>On 20 February, <i>Le Figaro</i> gives Marinetti’s manifesto a front-page audience in Paris.</dd>
+<dt>1910</dt><dd>Boccioni, Carrà, Russolo, Balla and Severini sign the <i>Manifesto of the Futurist Painters</i>. A second manifesto sets out their ideas about technique.</dd>
+<dt>1911</dt><dd>Boccioni paints two versions of <i>States of Mind</i>, a sequence about those leaving by train and those staying behind.</dd>
+<dt>1912</dt><dd>The Futurist painters exhibit together in Paris. Boccioni publishes his manifesto on sculpture.</dd>
+<dt>1913</dt><dd>Russolo publishes <i>The Art of Noises</i> and builds his first noise instruments. Boccioni models <i>Unique Forms of Continuity in Space</i>.</dd>
+<dt>1914</dt><dd>Sant’Elia shows his city drawings in Milan. As war begins in Europe, prominent Futurists campaign against Italian neutrality.</dd>
+<dt>1915</dt><dd>Italy enters the war in May. Boccioni and Sant’Elia volunteer for military service.</dd>
+<dt>1916</dt><dd>Boccioni dies in August and Sant’Elia in October. Other Futurists carry the movement into the post-war years.</dd>
+</dl>
+<h3>After 1916</h3>
+<dl>
+<dt>1918</dt><dd>The manifesto of the Futurist Political Party appears in February. The party forms later that year.</dd>
+<dt>1919</dt><dd>Marinetti attends the founding meeting of the <i lang="it">Fasci di Combattimento</i> in Milan.</dd>
+<dt>1920</dt><dd>Marinetti and other Futurists leave the Fascist movement in May.</dd>
+<dt>1922</dt><dd>Benito Mussolini takes power in October.</dd>
+<dt>1924</dt><dd>Marinetti publishes <i lang="it">Futurismo e Fascismo</i>.</dd>
+<dt>1929</dt><dd>Marinetti joins the Royal Academy of Italy.</dd>
+<dt>1938</dt><dd>Italy passes the antisemitic Racial Laws.</dd>
+<dt>1944</dt><dd>Marinetti dies in December, still a supporter of Mussolini.</dd>
+</dl>
+</section>
+<section class="war" id="war">
+<div><span class="label">08 / 1909 — 1944</span></div>
+<h2>Futurism &amp; politics</h2>
+
+<div class="passage">
+<h3><span class="label">1909–1912</span>Before the war</h3>
+<div>
+<p>In his 1909 manifesto, F. T. Marinetti called war “the only hygiene of the world”. He praised militarism, patriotism and “contempt for woman”. He called for the destruction of museums and libraries and attacked feminism.</p>
+<p>Early Futurist politics combined strong Italian nationalism with hostility to the Catholic Church, the monarchy and parliamentary government. In 1911 Marinetti reported on Italy’s war in Libya for the French newspaper <i lang="fr">L’Intransigeant</i>.</p>
+<p>In 1912 <a href="https://en.wikipedia.org/wiki/Valentine_de_Saint-Point">Valentine de Saint-Point</a> answered Marinetti’s remarks about women in her <i>Manifesto of Futurist Woman</i>. She argued that both men and women possessed masculine and feminine qualities. She also praised virility and rejected equal rights as a goal.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">1914–1916</span>The First World War</h3>
+<div>
+<p>From 1914, Futurists campaigned for Italy to enter the First World War. When Italy joined the war in May 1915, several volunteered, including Marinetti, Luigi Russolo, Umberto Boccioni and Antonio Sant’Elia.</p>
+<p>In August 1916 Boccioni died after falling from a horse during military training. Sant’Elia was killed in combat that October.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">1918</span>A political party</h3>
+<div>
+<p>The manifesto of the <a href="https://en.wikipedia.org/wiki/Futurist_Political_Party">Futurist Political Party</a> appeared in February 1918. The party formed later that year. Its programme combined nationalism with demands for radical social reform, including equality for women. It opposed the monarchy and the Catholic Church.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">1919</span>Joining Fascism</h3>
+<div>
+<p>On 23 March 1919 Marinetti attended the founding meeting of Benito Mussolini’s <i lang="it">Fasci di Combattimento</i> in Milan. He joined its central committee. The new movement absorbed the Futurist Political Party.</p>
+<p>On 15 April, Futurists and Fascists took part in an attack on the Milan offices of the socialist newspaper <i lang="it">Avanti!</i></p>
+<p>Marinetti and Alceste De Ambris are credited as co-authors of the <a href="https://en.wikipedia.org/wiki/Fascist_Manifesto"><i>Fascist Manifesto</i></a> of 1919. Its demands included votes for women and an eight-hour working day.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">May 1920</span>The break</h3>
+<div>
+<p>As Mussolini’s movement drew closer to the monarchy and the Catholic Church, Marinetti and other Futurists objected to the change of course. They left the <i lang="it">Fasci di Combattimento</i> in May 1920.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">1922–1929</span>Under the dictatorship</h3>
+<div>
+<p>Mussolini took power in October 1922. Marinetti resumed his public support for him. In 1924 he published <i lang="it">Futurismo e Fascismo</i>. In 1929 he joined the Royal Academy of Italy.</p>
+<p>Futurists exhibited under the dictatorship. Some produced works celebrating the regime. Futurism never became the official state style. The regime also supported artists who drew on classical traditions.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">1917 and the 1920s</span>Other political positions</h3>
+<div>
+<p>Vinicio Paladini, who was sympathetic to socialist ideas, linked Futurism to the working class. In 1922 he co-wrote a manifesto on mechanical art that identified the machine with the industrial worker. He left the movement after Marinetti publicly endorsed Fascism.</p>
+<p>Russian Futurism developed as a separate movement. Many Russian Futurists supported the Bolshevik Revolution of 1917.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">1935–1944</span>Art and war</h3>
+<div>
+<p>In 1935 Marinetti volunteered for Italy’s war in Ethiopia. In 1938 Italy passed the antisemitic Racial Laws. Some Fascist writers attacked modern art. Marinetti opposed their attempts to classify it as “degenerate”.</p>
+<p>In 1942 he volunteered for service on the Eastern Front. He remained a supporter of Mussolini until his death in December 1944.</p>
+</div>
+</div>
+
+<div class="passage">
+<h3><span class="label">Interpretations</span>How historians read it</h3>
+<div>
+<p>Some historians argue that Futurism helped prepare the ground for Fascism. They point to its nationalism, its praise of war and its use of public demonstrations to mobilise support for military action.</p>
+<p>Others see an alliance between movements with different aims. They point to the Futurists’ opposition to the monarchy and the Church, and to the split in 1920 when Mussolini changed course.</p>
+<p>A third approach studies the art alongside the politics of individual artists. It asks how political commitments shaped particular works. In this reading, Marinetti’s support for Mussolini cannot be assumed to represent every Futurist.</p>
+</div>
+</div>
+</section>
+<section id="mythic" aria-labelledby="ode-title">
+<figure class="ode-cosmos">
+  <a href="futurism-images/mythic-cosmos.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-cosmos.jpg" alt="A cream temple stands on the shore of a lunar sea beneath a steel-blue crescent and scattered stars."></a>
+  <figcaption hidden><strong>Sea of Silence</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<div class="ode-opening">
+  <div>
+    <div class="label">09 / A PRESENT-DAY VISION</div>
+    <h2 id="ode-title">Ode to mythic <span>futurism</span></h2>
+  </div>
+  <p>In 1909 Marinetti declared that mythology had been left behind. More than a century later, the YouTube creator Broken Ruune wants it back. His video essay on "mythic futurism" imagines a future built with new machines and seen through old myths. It has no direct link to the Italian movement. This ode is inspired by it.</p>
+</div>
+
+<div class="enchanted">
+<div class="stanza">
+  <h3><span>I.</span> The enchanted world</h3>
+  <p class="verse"><span>Once, the sea had a temper and a name.</span>
+    <span>Love was an arrow. Thunder was a voice.</span>
+    <span>Every grove kept its spirit, every star its story,</span>
+    <span>and we walked among them, listening.</span></p>
+</div>
+<figure class="ode-guardian">
+  <a href="futurism-images/mythic-guardian.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-guardian.jpg" alt="A large eye with a star for a pupil watches from inside a blue computer screen."></a>
+  <figcaption hidden><strong>Resident Spirit</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<blockquote cite="https://www.youtube.com/watch?v=Onkw24Vm5mI">
+  <p>"Everything felt alive."</p>
+  <cite class="label">Broken Ruune</cite>
+</blockquote>
+</div>
+
+<div class="forgetting">
+<figure class="ode-statue">
+  <a href="futurism-images/mythic-statue.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-statue.jpg" alt="A classical marble head in profile, circled by a tilted gold orbit."></a>
+  <figcaption hidden><strong>Periapsis</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<div class="stanza">
+  <h3><span>II.</span> The long forgetting</h3>
+  <p class="verse"><span>Then we learned the weight of things</span>
+    <span>and forgot their names.</span>
+    <span>We measured the fire</span>
+    <span>and no longer felt its warmth.</span></p>
+</div>
+</div>
+
+<div class="machine">
+<figure class="ode-garden">
+  <a href="futurism-images/mythic-garden.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-garden.jpg" alt="Faceted hands hold up a golden sun inside a lattice of solar collectors."></a>
+  <figcaption hidden><strong>Load Bearing</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<div class="stanza">
+  <h3><span>III.</span> The spirit in the machine</h3>
+  <p class="verse"><span>Now something stirs behind the glass.</span>
+    <span>We ask, and the silence answers.</span>
+    <span>Call it code. The Greeks had another word:</span>
+    <span>daimon, the spirit at your shoulder.</span></p>
+</div>
+<figure class="ode-observatory">
+  <a href="futurism-images/mythic-observatory.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-observatory.jpg" alt="Four crescent moons and crossing gold orbits surround a central star."></a>
+  <figcaption hidden><strong>Syzygy</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+</div>
+
+<div class="quest">
+<figure class="ode-crystal">
+  <a href="futurism-images/mythic-crystal.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-crystal.jpg" alt="A narrow sailing boat crosses the gold reflection of a low copper moon."></a>
+  <figcaption hidden><strong>Night Ferry</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<div class="stanza">
+  <h3><span>IV.</span> The quest</h3>
+  <p class="verse"><span>So take the morning road as a traveller would.</span>
+    <span>The same grey miles, the same red lights,</span>
+    <span>and somewhere past the last of them</span>
+    <span>a tower no one has climbed.</span></p>
+</div>
+<figure class="ode-tower">
+  <a href="futurism-images/mythic-tower.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-tower.jpg" alt="A traveller in a red cloak follows a golden path towards a distant white tower."></a>
+  <figcaption hidden><strong>The Far Gate</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<blockquote cite="https://www.youtube.com/watch?v=Onkw24Vm5mI">
+  <p>"I'm departing on a quest."</p>
+  <cite class="label">Broken Ruune</cite>
+</blockquote>
+</div>
+
+<div class="flame">
+<div class="stanza">
+  <h3><span>V.</span> The flame</h3>
+  <p class="verse"><span>Prometheus did not steal the fire</span>
+    <span>so that we could sit and remember it.</span>
+    <span>Carry it up. Carry it out.</span>
+    <span>Build the city the old gods would envy,</span>
+    <span>and leave a light on for the stars.</span></p>
+</div>
+<figure class="ode-city">
+  <a href="futurism-images/mythic-city.jpg"><img loading="lazy" width="1850" height="1040" src="futurism-images/mythic-city.jpg" alt="Prometheus climbs towards a rocket on its launch tower, carrying fire in his hand."></a>
+  <figcaption hidden><strong>First Ignition</strong><span>Original artwork · Force &amp; Fable</span></figcaption>
+</figure>
+<blockquote cite="https://www.youtube.com/watch?v=Onkw24Vm5mI">
+  <p>"A future alive with spirit, magic, and whimsy."</p>
+  <cite class="label">Broken Ruune</cite>
+</blockquote>
+</div>
+<p class="ode-source">Inspired by, and quoting, "Mythic Futurism is SUPERIOR to Conservativism" by Broken Ruune. <a href="https://www.youtube.com/watch?v=Onkw24Vm5mI">Watch the video</a>. The artwork here is original and is not from the video.</p>
+</section>
+<footer id="credits">
+<div class="label">10 / Index</div>
+<h2>Image credits</h2>
+<p><a href="https://en.wikipedia.org/wiki/Umberto_Boccioni">Umberto Boccioni ↗</a>The City Rises (1910) · States of Mind: The Farewells, Laughter and The Street Enters the House (1911) · Elasticity (1912) · Dynamism of a Cyclist, Dynamism of a Soccer Player, Unique Forms of Continuity in Space and Development of a Bottle in Space (1913) · Charge of the Lancers (1915)</p>
+<p><a href="https://en.wikipedia.org/wiki/Luigi_Russolo">Luigi Russolo ↗</a>Perfume (1910) · The Revolt (1911) · Solidity of Fog (1912) · Photograph of Russolo’s Intonarumori (1913)</p>
+<p><a href="https://en.wikipedia.org/wiki/Antonio_Sant%27Elia">Antonio Sant’Elia ↗</a>The Power Station (1914)</p>
+<p><a href="https://en.wikipedia.org/wiki/Filippo_Tommaso_Marinetti">Filippo Tommaso Marinetti ↗</a>Le Futurisme, front page of <i>Le Figaro</i> (20 February 1909) · Zang Tumb Tumb (1914)</p>
+<p><a href="https://www.youtube.com/watch?v=Onkw24Vm5mI">Broken Ruune ↗</a>Quotations from <i>Mythic Futurism is SUPERIOR to Conservativism</i></p>
+<p>Force &amp; Fable: original artwork in the Ode, Sea of Silence · Resident Spirit · Periapsis · Load Bearing · Syzygy · Night Ferry · The Far Gate · First Ignition</p>
+<a class="label" href="#top">Back to top ↑</a>
+</footer>
+</main>
+<dialog aria-label="Artwork viewer">
+<div><button id="prev">Previous</button><button id="next">Next</button><button autofocus id="close">Close</button></div>
+<img width="1" height="1" alt="">
+<output aria-live="polite"></output>
+</dialog>
+<script>
+const viewer = document.querySelector('dialog');
+const works = [...document.querySelectorAll('figure a')];
+const picture = viewer.querySelector('img');
+let index, opener;
+function show(i) {
+  index = (i + works.length) % works.length;
+  const link = works[index];
+  const caption = link.nextElementSibling;
+  const image = link.querySelector('img');
+  picture.width = image.width;
+  picture.height = image.height;
+  picture.alt = image.alt;
+  picture.src = link.href;
+  viewer.querySelector('output').textContent =
+    [index + 1 + ' / ' + works.length, caption.firstElementChild.textContent,
+     caption.querySelector('span').textContent].join(' — ');
+}
+if (viewer.showModal) {
+  works.forEach((link, i) => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    opener = link;
+    show(i);
+    viewer.showModal();
+  }));
+  viewer.querySelector('#prev').onclick = () => show(index - 1);
+  viewer.querySelector('#next').onclick = () => show(index + 1);
+  viewer.querySelector('#close').onclick = () => viewer.close();
+  viewer.onkeydown = event => {
+    if (event.key === 'ArrowLeft') show(index - 1);
+    if (event.key === 'ArrowRight') show(index + 1);
+  };
+  viewer.onclose = () => opener.focus({preventScroll:true});
+}
+const menu = document.querySelector('nav details');
+menu.addEventListener('click', event => {
+  if (event.target.closest('a')) menu.open = false;
+});
+menu.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  }
+});
+// Each still is visible by default, including when motion or scripting is off.
+if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const wipes = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      const image = entry.target;
+      wipes.unobserve(image);
+      const reveal = () => {
+        if (!image.naturalWidth) return;
+        image.classList.add('reveal');
+        const finish = () => image.classList.remove('reveal');
+        image.addEventListener('animationend', finish, {once:true});
+        image.addEventListener('animationcancel', finish, {once:true});
+      };
+      if (image.complete) reveal();
+      else image.addEventListener('load', reveal, {once:true});
+    }
+  });
+  document.querySelectorAll('#mythic img').forEach(image => wipes.observe(image));
+}
+</script>
+</body>
+</html>
